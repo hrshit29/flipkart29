@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  KENGERI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #160  No Junction
+     Coords       : 12.93206, 77.51572
+     Violations   : 95  |  Score: 348
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (27.4% main road)
+     Deploy window: 6am–8am  (peak: 36.8%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #210  No Junction
+     Coords       : 12.91396, 77.48678
+     Violations   : 16  |  Score: 224
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (100.0% main road)
+     Deploy window: 3am–5am  (peak: 43.8%)
+     Best day     : Tue  |  Top vehicle: PRIVATE BUS
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #273  No Junction
+     Coords       : 12.92522, 77.49879
+     Violations   : 17  |  Score: 134
+     Risk tier    : LOW
+     Top offence  : main road block  (52.9% main road)
+     Deploy window: 7am–9am  (peak: 47.1%)
+     Best day     : Fri  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #289  No Junction
+     Coords       : 12.91137, 77.48034
+     Violations   : 42  |  Score: 125
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (21.4% main road)
+     Deploy window: 8am–10am  (peak: 57.1%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #325  No Junction
+     Coords       : 12.9144, 77.48129
+     Violations   : 55  |  Score: 107
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (14.5% main road)
+     Deploy window: 4am–6am  (peak: 18.2%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

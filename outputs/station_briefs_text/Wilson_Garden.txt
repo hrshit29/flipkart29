@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  WILSON GARDEN
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #63  BTP192 - Urvashi Theater
+     Coords       : 12.956, 77.5855
+     Violations   : 949  |  Score: 1,361
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.4% main road)
+     Deploy window: 2am–4am  (peak: 42.1%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #107  BTP218 - Syndicate Bank Junction
+     Coords       : 12.93738, 77.58496
+     Violations   : 452  |  Score: 654
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.9% main road)
+     Deploy window: 11am–1pm  (peak: 35.0%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #126  BTP186 - 9th Cross, 4th Main, Jayanagar
+     Coords       : 12.93941, 77.584
+     Violations   : 447  |  Score: 525
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 3am–5am  (peak: 31.3%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #153  BTP123 - 10th Cross, Wilson Garden
+     Coords       : 12.94514, 77.59503
+     Violations   : 283  |  Score: 365
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.4% main road)
+     Deploy window: 11am–1pm  (peak: 45.9%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #219  BTP123 - 10th Cross, Wilson Garden
+     Coords       : 12.94896, 77.59767
+     Violations   : 147  |  Score: 209
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 8am–10am  (peak: 68.7%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

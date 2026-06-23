@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  MAHADEVAPURA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #5  No Junction
+     Coords       : 12.99632, 77.66863
+     Violations   : 2,026  |  Score: 15,330
+     Risk tier    : CRITICAL
+     Top offence  : main road block  (62.5% main road)
+     Deploy window: 9am–11am  (peak: 43.6%)
+     Best day     : Sat  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #13  No Junction
+     Coords       : 13.00034, 77.67692
+     Violations   : 2,087  |  Score: 7,782
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (32.0% main road)
+     Deploy window: 1am–3am  (peak: 15.1%)
+     Best day     : Thu  |  Top vehicle: PASSENGER AUTO
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #17  No Junction
+     Coords       : 12.99554, 77.69576
+     Violations   : 1,427  |  Score: 6,548
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (26.6% main road)
+     Deploy window: 10am–12pm  (peak: 60.4%)
+     Best day     : Sun  |  Top vehicle: PASSENGER AUTO
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #21  No Junction
+     Coords       : 12.97914, 77.69515
+     Violations   : 509  |  Score: 4,196
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (42.0% main road)
+     Deploy window: 3am–5am  (peak: 29.1%)
+     Best day     : Thu  |  Top vehicle: MAXI-CAB
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #48  No Junction
+     Coords       : 12.98759, 77.73468
+     Violations   : 597  |  Score: 1,988
+     Risk tier    : HIGH
+     Top offence  : double parking  (1.2% main road)
+     Deploy window: 3am–5am  (peak: 28.1%)
+     Best day     : Fri  |  Top vehicle: MOTOR CYCLE
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.

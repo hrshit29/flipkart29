@@ -1,0 +1,31 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  CITY MARKET
+============================================================
+  Top 3 hotspots by congestion impact
+
+  #98  BTP167 - JC Road Junction
+     Coords       : 12.95706, 77.58112
+     Violations   : 431  |  Score: 757
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (7.2% main road)
+     Deploy window: 7am–9am  (peak: 45.7%)
+     Best day     : Fri  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #488  BTP167 - JC Road Junction
+     Coords       : 12.96042, 77.57992
+     Violations   : 43  |  Score: 48
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 1am–3am  (peak: 0.0%)
+     Best day     : Sun  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #574  BTP167 - JC Road Junction
+     Coords       : 12.95903, 77.5792
+     Violations   : 35  |  Score: 37
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 6am–8am  (peak: 5.7%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

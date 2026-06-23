@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HEBBALA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #20  No Junction
+     Coords       : 13.03557, 77.58906
+     Violations   : 3,473  |  Score: 4,308
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.1% main road)
+     Deploy window: 3am–5am  (peak: 33.7%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #345  No Junction
+     Coords       : 13.04296, 77.59053
+     Violations   : 54  |  Score: 95
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (5.6% main road)
+     Deploy window: 10am–12pm  (peak: 38.9%)
+     Best day     : Wed  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #487  No Junction
+     Coords       : 13.05571, 77.59413
+     Violations   : 46  |  Score: 48
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 5am–7am  (peak: 6.5%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #493  No Junction
+     Coords       : 13.06694, 77.59424
+     Violations   : 40  |  Score: 48
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 4am–6am  (peak: 37.5%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #590  No Junction
+     Coords       : 13.07274, 77.60361
+     Violations   : 15  |  Score: 35
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (6.7% main road)
+     Deploy window: 12pm–2pm  (peak: 26.7%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HALASURU GATE
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #95  BTP076 - Hudson Circle
+     Coords       : 12.96815, 77.58796
+     Violations   : 546  |  Score: 778
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.5% main road)
+     Deploy window: 4am–6am  (peak: 39.9%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #133  BTP180 - Swagath Poornima Theatre
+     Coords       : 12.96157, 77.58809
+     Violations   : 323  |  Score: 455
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (2.2% main road)
+     Deploy window: 4am–6am  (peak: 31.0%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #264  BTP168 - MSR Building, JC Road
+     Coords       : 12.96115, 77.58386
+     Violations   : 102  |  Score: 146
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (3.9% main road)
+     Deploy window: 6am–8am  (peak: 23.5%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #297  BTP063 - Siddalingaiah Circle
+     Coords       : 12.97103, 77.59286
+     Violations   : 96  |  Score: 120
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 2am–4am  (peak: 27.1%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #322  BTP203 - RRMR Junction
+     Coords       : 12.96793, 77.59231
+     Violations   : 50  |  Score: 108
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (6.0% main road)
+     Deploy window: 10pm–12am  (peak: 10.0%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

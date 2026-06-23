@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  KAMAKSHIPALYA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #149  No Junction
+     Coords       : 12.9901, 77.50356
+     Violations   : 160  |  Score: 378
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (8.8% main road)
+     Deploy window: 10am–12pm  (peak: 45.0%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #182  No Junction
+     Coords       : 12.9893, 77.5006
+     Violations   : 203  |  Score: 278
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.5% main road)
+     Deploy window: 10am–12pm  (peak: 55.7%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #214  No Junction
+     Coords       : 12.98701, 77.51923
+     Violations   : 178  |  Score: 219
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 8am–10am  (peak: 43.3%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #248  No Junction
+     Coords       : 12.98917, 77.50784
+     Violations   : 94  |  Score: 160
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (6.4% main road)
+     Deploy window: 3am–5am  (peak: 29.8%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #364  No Junction
+     Coords       : 12.98545, 77.47985
+     Violations   : 55  |  Score: 86
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.8% main road)
+     Deploy window: 11am–1pm  (peak: 69.1%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

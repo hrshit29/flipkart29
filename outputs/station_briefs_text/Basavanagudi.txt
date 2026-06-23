@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  BASAVANAGUDI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #29  BTP108 - Tagore Park Junction
+     Coords       : 12.94404, 77.57131
+     Violations   : 2,249  |  Score: 3,256
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (3.8% main road)
+     Deploy window: 10am–12pm  (peak: 39.9%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #118  No Junction
+     Coords       : 12.94165, 77.56709
+     Violations   : 440  |  Score: 558
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.1% main road)
+     Deploy window: 3am–5am  (peak: 24.1%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #204  BTP184 - Lalbagh West Gate
+     Coords       : 12.94808, 77.57996
+     Violations   : 173  |  Score: 231
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.2% main road)
+     Deploy window: 2am–4am  (peak: 43.4%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #208  BTP216 - Yediyur Junction
+     Coords       : 12.93825, 77.57692
+     Violations   : 186  |  Score: 225
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.1% main road)
+     Deploy window: 5am–7am  (peak: 10.2%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #232  BTP109 - Dewan Madhava Rao Junction
+     Coords       : 12.94026, 77.57302
+     Violations   : 149  |  Score: 181
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 4am–6am  (peak: 35.6%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

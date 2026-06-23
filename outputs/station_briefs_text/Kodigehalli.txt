@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  KODIGEHALLI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #12  No Junction
+     Coords       : 13.07103, 77.58841
+     Violations   : 6,068  |  Score: 8,452
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.6% main road)
+     Deploy window: 11am–1pm  (peak: 57.0%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #58  No Junction
+     Coords       : 13.06284, 77.58929
+     Violations   : 888  |  Score: 1,479
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.8% main road)
+     Deploy window: 12pm–2pm  (peak: 13.0%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #65  No Junction
+     Coords       : 13.04749, 77.57562
+     Violations   : 1,072  |  Score: 1,292
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.1% main road)
+     Deploy window: 2am–4am  (peak: 29.9%)
+     Best day     : Thu  |  Top vehicle: MOTOR CYCLE
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #91  No Junction
+     Coords       : 13.05005, 77.59313
+     Violations   : 476  |  Score: 787
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (2.3% main road)
+     Deploy window: 2am–4am  (peak: 27.3%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #201  No Junction
+     Coords       : 13.05849, 77.59305
+     Violations   : 159  |  Score: 232
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.6% main road)
+     Deploy window: 10am–12pm  (peak: 54.7%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  YELAHANKA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #82  No Junction
+     Coords       : 13.0971, 77.5995
+     Violations   : 765  |  Score: 884
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.3% main road)
+     Deploy window: 1am–3am  (peak: 3.5%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #129  No Junction
+     Coords       : 13.09364, 77.59422
+     Violations   : 402  |  Score: 496
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 7am–9am  (peak: 42.3%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #192  No Junction
+     Coords       : 13.09965, 77.58866
+     Violations   : 177  |  Score: 244
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.1% main road)
+     Deploy window: 10am–12pm  (peak: 54.8%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #258  No Junction
+     Coords       : 13.09929, 77.59742
+     Violations   : 70  |  Score: 153
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (8.6% main road)
+     Deploy window: 8am–10am  (peak: 52.9%)
+     Best day     : Thu  |  Top vehicle: MOTOR CYCLE
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #314  No Junction
+     Coords       : 13.08171, 77.54822
+     Violations   : 47  |  Score: 112
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (12.8% main road)
+     Deploy window: 10am–12pm  (peak: 48.9%)
+     Best day     : Mon  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ℹ️  Monitor. Add to monthly review.

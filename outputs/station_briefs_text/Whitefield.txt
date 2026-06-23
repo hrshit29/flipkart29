@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  WHITEFIELD
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #31  No Junction
+     Coords       : 12.95144, 77.7175
+     Violations   : 390  |  Score: 2,944
+     Risk tier    : HIGH
+     Top offence  : main road block  (67.2% main road)
+     Deploy window: 8am–10am  (peak: 47.4%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #77  No Junction
+     Coords       : 12.9855, 77.74574
+     Violations   : 95  |  Score: 989
+     Risk tier    : HIGH
+     Top offence  : main road block  (94.7% main road)
+     Deploy window: 10am–12pm  (peak: 73.7%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #86  No Junction
+     Coords       : 12.96364, 77.73309
+     Violations   : 98  |  Score: 839
+     Risk tier    : HIGH
+     Top offence  : main road block  (63.3% main road)
+     Deploy window: 10am–12pm  (peak: 68.4%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #111  No Junction
+     Coords       : 12.94223, 77.74723
+     Violations   : 97  |  Score: 625
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (40.2% main road)
+     Deploy window: 11am–1pm  (peak: 39.2%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #124  No Junction
+     Coords       : 12.95637, 77.73215
+     Violations   : 73  |  Score: 528
+     Risk tier    : MEDIUM
+     Top offence  : transit zone  (16.4% main road)
+     Deploy window: 9am–11am  (peak: 43.8%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

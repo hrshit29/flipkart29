@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  MAGADI ROAD
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #33  BTP074 - Leprosy Hospital Junction
+     Coords       : 12.97569, 77.55968
+     Violations   : 1,816  |  Score: 2,830
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (3.6% main road)
+     Deploy window: 3am–5am  (peak: 34.1%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #39  BTP091 - Sirsi Circle
+     Coords       : 12.96437, 77.55399
+     Violations   : 826  |  Score: 2,483
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (15.5% main road)
+     Deploy window: 2am–4am  (peak: 35.8%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #56  BTP010 - Rajajinagar Entrance
+     Coords       : 12.98043, 77.55676
+     Violations   : 769  |  Score: 1,589
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (9.1% main road)
+     Deploy window: 11am–1pm  (peak: 32.4%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #146  BTP010 - Rajajinagar Entrance
+     Coords       : 12.98244, 77.56293
+     Violations   : 256  |  Score: 385
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.2% main road)
+     Deploy window: 11am–1pm  (peak: 55.9%)
+     Best day     : Fri  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #168  BTP092 - Bangalore Builders Junction
+     Coords       : 12.96021, 77.55422
+     Violations   : 17  |  Score: 316
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (88.2% main road)
+     Deploy window: 2am–4am  (peak: 11.8%)
+     Best day     : Sat  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

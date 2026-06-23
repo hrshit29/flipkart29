@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  R.T. NAGAR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #78  No Junction
+     Coords       : 13.02498, 77.58528
+     Violations   : 650  |  Score: 952
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (2.0% main road)
+     Deploy window: 10am–12pm  (peak: 49.8%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #114  No Junction
+     Coords       : 13.02292, 77.5929
+     Violations   : 464  |  Score: 592
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.3% main road)
+     Deploy window: 7am–9am  (peak: 30.6%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #170  No Junction
+     Coords       : 13.00548, 77.59363
+     Violations   : 193  |  Score: 311
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (4.7% main road)
+     Deploy window: 9am–11am  (peak: 40.9%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #267  No Junction
+     Coords       : 13.01765, 77.59167
+     Violations   : 119  |  Score: 140
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 3am–5am  (peak: 19.3%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #286  No Junction
+     Coords       : 13.00132, 77.59532
+     Violations   : 79  |  Score: 126
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (2.5% main road)
+     Deploy window: 10am–12pm  (peak: 62.0%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

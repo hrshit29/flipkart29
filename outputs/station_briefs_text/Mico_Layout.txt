@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  MICO LAYOUT
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #41  BTP140 - Madiwala Check Post
+     Coords       : 12.92908, 77.60947
+     Violations   : 389  |  Score: 2,445
+     Risk tier    : HIGH
+     Top offence  : main road block  (63.8% main road)
+     Deploy window: 2am–4am  (peak: 31.4%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #83  BTP130 - GD Mara Junction
+     Coords       : 12.90807, 77.60079
+     Violations   : 600  |  Score: 868
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (2.2% main road)
+     Deploy window: 10am–12pm  (peak: 58.2%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #84  BTP126 - Dairy Circle
+     Coords       : 12.93679, 77.6017
+     Violations   : 206  |  Score: 867
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (49.0% main road)
+     Deploy window: 6am–8am  (peak: 14.6%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #100  BTP163 - 16th Main Road, BTM Layout
+     Coords       : 12.91369, 77.60649
+     Violations   : 605  |  Score: 730
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.2% main road)
+     Deploy window: 11am–1pm  (peak: 30.1%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #108  BTP136 - Hosur-Tavarkere Road Junction
+     Coords       : 12.93557, 77.60818
+     Violations   : 105  |  Score: 650
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (71.4% main road)
+     Deploy window: 2am–4am  (peak: 11.4%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

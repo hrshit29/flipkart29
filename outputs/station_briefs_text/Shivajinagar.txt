@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  SHIVAJINAGAR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #2  BTP051 - Safina Plaza Junction
+     Coords       : 12.98197, 77.60801
+     Violations   : 25,390  |  Score: 40,276
+     Risk tier    : CRITICAL
+     Top offence  : wrong/no parking  (2.2% main road)
+     Deploy window: 10am–12pm  (peak: 60.8%)
+     Best day     : Sun  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #35  BTP042 - Minsk Square Junction (CTO)
+     Coords       : 12.98128, 77.59846
+     Violations   : 2,149  |  Score: 2,691
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.3% main road)
+     Deploy window: 4am–6am  (peak: 37.1%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #66  BTP171 - Indian Express (Balekundri)
+     Coords       : 12.98945, 77.59974
+     Violations   : 1,016  |  Score: 1,287
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.8% main road)
+     Deploy window: 3am–5am  (peak: 22.4%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #552  No Junction
+     Coords       : 12.99013, 77.6038
+     Violations   : 27  |  Score: 39
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (3.7% main road)
+     Deploy window: 11am–1pm  (peak: 33.3%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #614  BTP051 - Safina Plaza Junction
+     Coords       : 12.978, 77.60972
+     Violations   : 21  |  Score: 31
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 66.7%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

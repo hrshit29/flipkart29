@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HENNURU
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #116  No Junction
+     Coords       : 13.0718, 77.63373
+     Violations   : 104  |  Score: 583
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (39.4% main road)
+     Deploy window: 7am–9am  (peak: 31.7%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #222  No Junction
+     Coords       : 13.08355, 77.63763
+     Violations   : 71  |  Score: 197
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (31.0% main road)
+     Deploy window: 12pm–2pm  (peak: 11.3%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #278  No Junction
+     Coords       : 13.06813, 77.62936
+     Violations   : 29  |  Score: 130
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (44.8% main road)
+     Deploy window: 4am–6am  (peak: 31.0%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #342  No Junction
+     Coords       : 13.04562, 77.62719
+     Violations   : 82  |  Score: 96
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 1pm–3pm  (peak: 31.7%)
+     Best day     : Fri  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #360  No Junction
+     Coords       : 13.06043, 77.65209
+     Violations   : 68  |  Score: 89
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 48.5%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

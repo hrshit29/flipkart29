@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  CUBBON PARK
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #54  BTP063 - Siddalingaiah Circle
+     Coords       : 12.97141, 77.59733
+     Violations   : 1,046  |  Score: 1,680
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (4.7% main road)
+     Deploy window: 10am–12pm  (peak: 50.4%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #67  BTP041 - Gopal Gowda Circle
+     Coords       : 12.97813, 77.59093
+     Violations   : 722  |  Score: 1,282
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (10.0% main road)
+     Deploy window: 2am–4am  (peak: 30.7%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #190  BTP052 - CID Carlton House Junction
+     Coords       : 12.98084, 77.58823
+     Violations   : 162  |  Score: 245
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (3.1% main road)
+     Deploy window: 7am–9am  (peak: 34.6%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #283  BTP166 - Coffee Board Junction
+     Coords       : 12.98543, 77.59411
+     Violations   : 105  |  Score: 127
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.9% main road)
+     Deploy window: 6am–8am  (peak: 7.6%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #335  BTP042 - Minsk Square Junction (CTO)
+     Coords       : 12.97617, 77.59937
+     Violations   : 78  |  Score: 101
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.3% main road)
+     Deploy window: 6am–8am  (peak: 34.6%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  PEENYA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #79  No Junction
+     Coords       : 13.0399, 77.51855
+     Violations   : 328  |  Score: 951
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (14.0% main road)
+     Deploy window: 10am–12pm  (peak: 41.2%)
+     Best day     : Mon  |  Top vehicle: PASSENGER AUTO
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #159  No Junction
+     Coords       : 13.0454, 77.50712
+     Violations   : 253  |  Score: 348
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (2.0% main road)
+     Deploy window: 6am–8am  (peak: 28.5%)
+     Best day     : Sun  |  Top vehicle: MOTOR CYCLE
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #198  No Junction
+     Coords       : 13.04711, 77.501
+     Violations   : 162  |  Score: 236
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (2.5% main road)
+     Deploy window: 3am–5am  (peak: 28.4%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #207  No Junction
+     Coords       : 13.04189, 77.51449
+     Violations   : 101  |  Score: 226
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (10.9% main road)
+     Deploy window: 10am–12pm  (peak: 56.4%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #296  No Junction
+     Coords       : 12.99858, 77.52412
+     Violations   : 22  |  Score: 121
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (50.0% main road)
+     Deploy window: 10am–12pm  (peak: 63.6%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

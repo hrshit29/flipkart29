@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HALASUR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #18  No Junction
+     Coords       : 12.97347, 77.61857
+     Violations   : 2,889  |  Score: 5,325
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (5.5% main road)
+     Deploy window: 3am–5am  (peak: 28.1%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #30  No Junction
+     Coords       : 12.97894, 77.62876
+     Violations   : 276  |  Score: 3,150
+     Risk tier    : HIGH
+     Top offence  : main road block  (47.5% main road)
+     Deploy window: 8am–10am  (peak: 69.6%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #92  No Junction
+     Coords       : 12.98115, 77.63049
+     Violations   : 61  |  Score: 787
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (57.4% main road)
+     Deploy window: 7am–9am  (peak: 45.9%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #142  BTP145 - Sri Hatti Maramma Circle, Domluru
+     Coords       : 12.96104, 77.63704
+     Violations   : 280  |  Score: 398
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.4% main road)
+     Deploy window: 10am–12pm  (peak: 42.1%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #171  No Junction
+     Coords       : 12.97224, 77.63116
+     Violations   : 17  |  Score: 308
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (100.0% main road)
+     Deploy window: 11am–1pm  (peak: 88.2%)
+     Best day     : Mon  |  Top vehicle: MOTOR CYCLE
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

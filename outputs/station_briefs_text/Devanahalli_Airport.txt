@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  DEVANAHALLI AIRPORT
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #236  No Junction
+     Coords       : 13.24494, 77.71297
+     Violations   : 68  |  Score: 175
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (8.8% main road)
+     Deploy window: 8am–10am  (peak: 54.4%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #615  No Junction
+     Coords       : 13.24857, 77.71562
+     Violations   : 19  |  Score: 30
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (5.3% main road)
+     Deploy window: 4am–6am  (peak: 10.5%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #769  No Junction
+     Coords       : 13.20207, 77.67844
+     Violations   : 11  |  Score: 17
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 9am–11am  (peak: 81.8%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #772  No Junction
+     Coords       : 13.19826, 77.67976
+     Violations   : 11  |  Score: 17
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 72.7%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #773  No Junction
+     Coords       : 13.1963, 77.70497
+     Violations   : 11  |  Score: 17
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 81.8%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

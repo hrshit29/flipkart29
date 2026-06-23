@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  THALAGATTAPURA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #131  No Junction
+     Coords       : 12.88856, 77.56265
+     Violations   : 341  |  Score: 473
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.3% main road)
+     Deploy window: 10am–12pm  (peak: 66.3%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #250  No Junction
+     Coords       : 12.87577, 77.54383
+     Violations   : 61  |  Score: 158
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (19.7% main road)
+     Deploy window: 10am–12pm  (peak: 47.5%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #272  No Junction
+     Coords       : 12.8693, 77.53679
+     Violations   : 35  |  Score: 134
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (28.6% main road)
+     Deploy window: 11am–1pm  (peak: 62.9%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #371  No Junction
+     Coords       : 12.86245, 77.53021
+     Violations   : 45  |  Score: 85
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (6.7% main road)
+     Deploy window: 10am–12pm  (peak: 44.4%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #381  No Junction
+     Coords       : 12.87418, 77.54085
+     Violations   : 36  |  Score: 81
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (13.9% main road)
+     Deploy window: 6am–8am  (peak: 19.4%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

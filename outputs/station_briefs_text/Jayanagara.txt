@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  JAYANAGARA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #19  BTP189 - New Diagonal Road, Jayanagar
+     Coords       : 12.92867, 77.58311
+     Violations   : 2,208  |  Score: 4,510
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (6.1% main road)
+     Deploy window: 8am–10am  (peak: 53.0%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #57  BTP202 - East End Main Road, Jayanagar
+     Coords       : 12.91717, 77.59619
+     Violations   : 226  |  Score: 1,506
+     Risk tier    : HIGH
+     Top offence  : main road block  (37.2% main road)
+     Deploy window: 2am–4am  (peak: 23.9%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #88  BTP127 - Sagar Hospital, Jayanagar
+     Coords       : 12.92697, 77.59706
+     Violations   : 45  |  Score: 808
+     Risk tier    : HIGH
+     Top offence  : main road block  (71.1% main road)
+     Deploy window: 3am–5am  (peak: 4.4%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #154  BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar
+     Coords       : 12.91734, 77.57822
+     Violations   : 187  |  Score: 364
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (9.6% main road)
+     Deploy window: 5am–7am  (peak: 23.0%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #169  BTP127 - Sagar Hospital, Jayanagar
+     Coords       : 12.92837, 77.59725
+     Violations   : 16  |  Score: 315
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (75.0% main road)
+     Deploy window: 10am–12pm  (peak: 87.5%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

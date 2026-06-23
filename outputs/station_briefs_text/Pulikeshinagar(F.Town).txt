@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  PULIKESHINAGAR(F.TOWN)
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #42  No Junction
+     Coords       : 12.99554, 77.61276
+     Violations   : 1,984  |  Score: 2,444
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.0% main road)
+     Deploy window: 2am–4am  (peak: 17.6%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #81  No Junction
+     Coords       : 13.00016, 77.61125
+     Violations   : 640  |  Score: 923
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.3% main road)
+     Deploy window: 11am–1pm  (peak: 33.6%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #161  No Junction
+     Coords       : 12.98749, 77.61867
+     Violations   : 211  |  Score: 347
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (3.8% main road)
+     Deploy window: 9am–11am  (peak: 56.4%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #186  No Junction
+     Coords       : 12.9993, 77.62484
+     Violations   : 192  |  Score: 268
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.0% main road)
+     Deploy window: 3am–5am  (peak: 34.4%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #235  No Junction
+     Coords       : 12.99132, 77.60501
+     Violations   : 55  |  Score: 175
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (23.6% main road)
+     Deploy window: 2am–4am  (peak: 41.8%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

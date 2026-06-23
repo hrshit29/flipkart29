@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  VIJAYANAGARA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #11  BTP020 - Hosahalli Metro Station
+     Coords       : 12.97446, 77.54733
+     Violations   : 8,412  |  Score: 11,186
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.3% main road)
+     Deploy window: 10am–12pm  (peak: 41.3%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #16  BTP016 - 5th Main Road, RPC Layout
+     Coords       : 12.96722, 77.5379
+     Violations   : 4,756  |  Score: 6,558
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.9% main road)
+     Deploy window: 10am–12pm  (peak: 43.1%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #52  BTP208 - Havanur Circle
+     Coords       : 12.98874, 77.53773
+     Violations   : 1,017  |  Score: 1,791
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (6.4% main road)
+     Deploy window: 10am–12pm  (peak: 55.5%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #101  BTP020 - Hosahalli Metro Station
+     Coords       : 12.97053, 77.5463
+     Violations   : 556  |  Score: 729
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.7% main road)
+     Deploy window: 4am–6am  (peak: 41.9%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #301  BTP214 - 5th Main Chamrajpet  Junction
+     Coords       : 12.97613, 77.53149
+     Violations   : 78  |  Score: 118
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (5.1% main road)
+     Deploy window: 11am–1pm  (peak: 38.5%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

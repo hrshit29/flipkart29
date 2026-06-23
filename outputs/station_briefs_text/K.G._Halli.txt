@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  K.G. HALLI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #132  No Junction
+     Coords       : 13.03502, 77.62464
+     Violations   : 392  |  Score: 470
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 3am–5am  (peak: 9.9%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #262  No Junction
+     Coords       : 13.04196, 77.61363
+     Violations   : 37  |  Score: 150
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (29.7% main road)
+     Deploy window: 8am–10am  (peak: 45.9%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #327  No Junction
+     Coords       : 13.03646, 77.62328
+     Violations   : 62  |  Score: 107
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.6% main road)
+     Deploy window: 3am–5am  (peak: 45.2%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #397  No Junction
+     Coords       : 13.03196, 77.62355
+     Violations   : 56  |  Score: 75
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 4am–6am  (peak: 0.0%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #410  No Junction
+     Coords       : 13.00797, 77.61294
+     Violations   : 35  |  Score: 73
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (17.1% main road)
+     Deploy window: 1pm–3pm  (peak: 25.7%)
+     Best day     : Fri  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

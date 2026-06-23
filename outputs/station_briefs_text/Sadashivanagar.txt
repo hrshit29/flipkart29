@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  SADASHIVANAGAR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #53  No Junction
+     Coords       : 13.02786, 77.57469
+     Violations   : 1,217  |  Score: 1,696
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.2% main road)
+     Deploy window: 10am–12pm  (peak: 41.0%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #135  No Junction
+     Coords       : 13.0074, 77.57927
+     Violations   : 180  |  Score: 435
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (16.7% main road)
+     Deploy window: 10am–12pm  (peak: 47.2%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #226  No Junction
+     Coords       : 13.00559, 77.58066
+     Violations   : 59  |  Score: 190
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (30.5% main road)
+     Deploy window: 7am–9am  (peak: 32.2%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #276  BTP030 - Mekhri Circle
+     Coords       : 13.01102, 77.58359
+     Violations   : 52  |  Score: 134
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (21.2% main road)
+     Deploy window: 1am–3am  (peak: 36.5%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #365  No Junction
+     Coords       : 12.99933, 77.58381
+     Violations   : 38  |  Score: 86
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (7.9% main road)
+     Deploy window: 7am–9am  (peak: 68.4%)
+     Best day     : Thu  |  Top vehicle: MOPED
+     ACTION       : ℹ️  Monitor. Add to monthly review.

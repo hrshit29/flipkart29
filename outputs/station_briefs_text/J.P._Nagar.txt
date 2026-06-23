@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  J.P. NAGAR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #117  BTP197 - 9th Cross, 24th Main, JP Nagar
+     Coords       : 12.91382, 77.58586
+     Violations   : 273  |  Score: 562
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (12.8% main road)
+     Deploy window: 10am–12pm  (peak: 45.1%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #148  BTP117 - 9th Cross, Kanakapura Road
+     Coords       : 12.91109, 77.57463
+     Violations   : 316  |  Score: 383
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (2.2% main road)
+     Deploy window: 2am–4am  (peak: 5.1%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #193  BTP221 - 15th Cross, 24th Main, JP Nagar
+     Coords       : 12.90486, 77.58567
+     Violations   : 86  |  Score: 244
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (22.1% main road)
+     Deploy window: 9am–11am  (peak: 59.3%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #228  No Junction
+     Coords       : 12.89471, 77.59912
+     Violations   : 173  |  Score: 188
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 6am–8am  (peak: 8.1%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #241  BTP222 - Delmia Circle
+     Coords       : 12.90631, 77.59168
+     Violations   : 79  |  Score: 166
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (15.2% main road)
+     Deploy window: 2am–4am  (peak: 30.4%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

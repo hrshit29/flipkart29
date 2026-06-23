@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  SHESHADRIPURAM
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #80  BTP032 - Windsor Circle
+     Coords       : 12.99666, 77.58425
+     Violations   : 356  |  Score: 933
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (7.3% main road)
+     Deploy window: 9am–11am  (peak: 78.9%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #199  No Junction
+     Coords       : 12.99801, 77.58151
+     Violations   : 170  |  Score: 234
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.6% main road)
+     Deploy window: 9am–11am  (peak: 59.4%)
+     Best day     : Sat  |  Top vehicle: MOTOR CYCLE
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #310  No Junction
+     Coords       : 12.98815, 77.57237
+     Violations   : 94  |  Score: 114
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.1% main road)
+     Deploy window: 2am–4am  (peak: 22.3%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #431  No Junction
+     Coords       : 12.99345, 77.57394
+     Violations   : 53  |  Score: 66
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 5am–7am  (peak: 30.2%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #442  No Junction
+     Coords       : 12.99343, 77.56798
+     Violations   : 26  |  Score: 61
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (11.5% main road)
+     Deploy window: 8am–10am  (peak: 73.1%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

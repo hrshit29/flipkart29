@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  JEEVANBHEEMANAGAR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #15  BTP148 - 17th Main, Doopanahalli Bus Stop
+     Coords       : 12.9696, 77.64358
+     Violations   : 2,320  |  Score: 6,885
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (22.4% main road)
+     Deploy window: 7am–9am  (peak: 37.7%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #34  BTP148 - 17th Main, Doopanahalli Bus Stop
+     Coords       : 12.9598, 77.64688
+     Violations   : 1,484  |  Score: 2,810
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (8.1% main road)
+     Deploy window: 4am–6am  (peak: 29.8%)
+     Best day     : Thu  |  Top vehicle: PASSENGER AUTO
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #44  No Junction
+     Coords       : 12.97174, 77.6581
+     Violations   : 1,219  |  Score: 2,426
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.3% main road)
+     Deploy window: 6am–8am  (peak: 35.1%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #47  No Junction
+     Coords       : 12.97835, 77.64006
+     Violations   : 500  |  Score: 2,090
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (17.8% main road)
+     Deploy window: 8am–10am  (peak: 50.4%)
+     Best day     : Fri  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #106  BTP148 - 17th Main, Doopanahalli Bus Stop
+     Coords       : 12.96358, 77.64154
+     Violations   : 198  |  Score: 658
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (14.1% main road)
+     Deploy window: 9am–11am  (peak: 48.5%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

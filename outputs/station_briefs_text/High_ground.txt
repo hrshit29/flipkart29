@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HIGH GROUND
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #27  BTP032 - Windsor Circle
+     Coords       : 12.9926, 77.58894
+     Violations   : 2,988  |  Score: 3,346
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.7% main road)
+     Deploy window: 3am–5am  (peak: 15.7%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #94  BTP054 - Shivananda Circle
+     Coords       : 12.98363, 77.57749
+     Violations   : 517  |  Score: 780
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (3.3% main road)
+     Deploy window: 7am–9am  (peak: 36.2%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #137  BTP054 - Shivananda Circle
+     Coords       : 12.98708, 77.58027
+     Violations   : 252  |  Score: 417
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (4.0% main road)
+     Deploy window: 7am–9am  (peak: 50.4%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #158  BTP034 - LRDE Junction
+     Coords       : 12.98883, 77.59221
+     Violations   : 261  |  Score: 353
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.8% main road)
+     Deploy window: 5am–7am  (peak: 42.9%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #341  No Junction
+     Coords       : 12.99186, 77.59442
+     Violations   : 80  |  Score: 96
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 3am–5am  (peak: 28.7%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

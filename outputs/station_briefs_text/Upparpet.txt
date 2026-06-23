@@ -1,0 +1,22 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  UPPARPET
+============================================================
+  Top 2 hotspots by congestion impact
+
+  #1  BTP082 - KR Market Junction
+     Coords       : 12.97198, 77.57759
+     Violations   : 58,826  |  Score: 86,227
+     Risk tier    : CRITICAL
+     Top offence  : wrong/no parking  (2.8% main road)
+     Deploy window: 9am–11am  (peak: 42.2%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #679  BTP043 - Upparpet Junction
+     Coords       : 12.97163, 77.57365
+     Violations   : 16  |  Score: 23
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 7am–9am  (peak: 87.5%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  BANASWADI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #75  No Junction
+     Coords       : 12.99161, 77.65242
+     Violations   : 128  |  Score: 1,072
+     Risk tier    : HIGH
+     Top offence  : main road block  (98.4% main road)
+     Deploy window: 6am–8am  (peak: 0.0%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #76  No Junction
+     Coords       : 12.99364, 77.66268
+     Violations   : 852  |  Score: 1,013
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.1% main road)
+     Deploy window: 2pm–4pm  (peak: 30.8%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #196  No Junction
+     Coords       : 12.99497, 77.65407
+     Violations   : 33  |  Score: 241
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (84.8% main road)
+     Deploy window: 6am–8am  (peak: 0.0%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #242  No Junction
+     Coords       : 13.02249, 77.63796
+     Violations   : 150  |  Score: 164
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 12pm–2pm  (peak: 17.3%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #298  No Junction
+     Coords       : 13.02191, 77.63974
+     Violations   : 84  |  Score: 120
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.2% main road)
+     Deploy window: 9am–11am  (peak: 65.5%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

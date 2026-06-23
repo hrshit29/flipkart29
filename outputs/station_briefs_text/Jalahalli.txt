@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  JALAHALLI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #125  No Junction
+     Coords       : 13.05095, 77.55268
+     Violations   : 186  |  Score: 526
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (19.4% main road)
+     Deploy window: 3am–5am  (peak: 39.2%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #172  No Junction
+     Coords       : 13.05046, 77.52553
+     Violations   : 241  |  Score: 308
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 55.6%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #173  No Junction
+     Coords       : 13.05727, 77.54696
+     Violations   : 215  |  Score: 304
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.9% main road)
+     Deploy window: 11am–1pm  (peak: 45.1%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #174  No Junction
+     Coords       : 13.04731, 77.54249
+     Violations   : 41  |  Score: 303
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (63.4% main road)
+     Deploy window: 3am–5am  (peak: 14.6%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #195  No Junction
+     Coords       : 13.04573, 77.5489
+     Violations   : 26  |  Score: 241
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (50.0% main road)
+     Deploy window: 10am–12pm  (peak: 76.9%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

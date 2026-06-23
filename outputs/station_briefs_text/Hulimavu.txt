@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HULIMAVU
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #69  No Junction
+     Coords       : 12.89217, 77.63788
+     Violations   : 951  |  Score: 1,261
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.8% main road)
+     Deploy window: 2am–4am  (peak: 17.6%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #109  No Junction
+     Coords       : 12.88566, 77.64159
+     Violations   : 569  |  Score: 647
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 2am–4am  (peak: 10.4%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #113  No Junction
+     Coords       : 12.87627, 77.59599
+     Violations   : 519  |  Score: 604
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.2% main road)
+     Deploy window: 12pm–2pm  (peak: 25.6%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #152  No Junction
+     Coords       : 12.87598, 77.64789
+     Violations   : 326  |  Score: 367
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.3% main road)
+     Deploy window: 2am–4am  (peak: 4.3%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #238  No Junction
+     Coords       : 12.88077, 77.64505
+     Violations   : 149  |  Score: 171
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 2am–4am  (peak: 11.4%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

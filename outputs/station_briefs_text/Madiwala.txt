@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  MADIWALA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #87  BTP137 - Madiwala Traffic PS Junction
+     Coords       : 12.92526, 77.61884
+     Violations   : 588  |  Score: 830
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (1.4% main road)
+     Deploy window: 9am–11am  (peak: 40.6%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #155  BTP137 - Madiwala Traffic PS Junction
+     Coords       : 12.92012, 77.62098
+     Violations   : 108  |  Score: 363
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (25.0% main road)
+     Deploy window: 12pm–2pm  (peak: 23.1%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #358  BTP137 - Madiwala Traffic PS Junction
+     Coords       : 12.92255, 77.62263
+     Violations   : 81  |  Score: 90
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (2.5% main road)
+     Deploy window: 12am–2am  (peak: 0.0%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #379  No Junction
+     Coords       : 12.90328, 77.62615
+     Violations   : 57  |  Score: 81
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 73.7%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #467  BTP137 - Madiwala Traffic PS Junction
+     Coords       : 12.92302, 77.61904
+     Violations   : 28  |  Score: 53
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (7.1% main road)
+     Deploy window: 9am–11am  (peak: 60.7%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

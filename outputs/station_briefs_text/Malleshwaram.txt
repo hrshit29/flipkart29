@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  MALLESHWARAM
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #6  BTP001 - 10th Cross, Dr. Rajkumar Road
+     Coords       : 13.01018, 77.55334
+     Violations   : 10,468  |  Score: 14,822
+     Risk tier    : CRITICAL
+     Top offence  : wrong/no parking  (0.5% main road)
+     Deploy window: 9am–11am  (peak: 52.7%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #7  BTP027 - Modi Bridge Junction
+     Coords       : 12.99896, 77.5501
+     Violations   : 10,487  |  Score: 14,578
+     Risk tier    : CRITICAL
+     Top offence  : wrong/no parking  (1.8% main road)
+     Deploy window: 7am–9am  (peak: 45.8%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #8  BTP054 - Shivananda Circle
+     Coords       : 13.00027, 77.57115
+     Violations   : 9,835  |  Score: 13,556
+     Risk tier    : CRITICAL
+     Top offence  : wrong/no parking  (0.6% main road)
+     Deploy window: 10am–12pm  (peak: 49.6%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #68  No Junction
+     Coords       : 13.01534, 77.55521
+     Violations   : 185  |  Score: 1,277
+     Risk tier    : HIGH
+     Top offence  : main road block  (68.6% main road)
+     Deploy window: 11am–1pm  (peak: 36.8%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #246  BTP001 - 10th Cross, Dr. Rajkumar Road
+     Coords       : 13.00292, 77.55339
+     Violations   : 134  |  Score: 160
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 3am–5am  (peak: 23.1%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

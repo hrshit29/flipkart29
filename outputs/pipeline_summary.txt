@@ -1,0 +1,20 @@
+PARKING CONGESTION INTELLIGENCE — PIPELINE SUMMARY
+====================================================
+Total violations analysed  : 298,445
+Hotspot clusters found     : 908
+  CRITICAL tier            : 10
+  HIGH tier                : 81
+Police stations covered    : 54
+
+TOP 5 HIGHEST-PRIORITY HOTSPOTS
+------------------------------------
+  #1  BTP082 - KR Market Junction  [Upparpet]  score=86,227  tier=CRITICAL
+  #2  BTP051 - Safina Plaza Junction  [Shivajinagar]  score=40,276  tier=CRITICAL
+  #3  No Junction  [HAL Old Airport]  score=36,109  tier=CRITICAL
+  #4  No Junction  [HAL Old Airport]  score=26,456  tier=CRITICAL
+  #5  No Junction  [Mahadevapura]  score=15,330  tier=CRITICAL
+
+Outputs
+  hotspot_clusters_ranked.csv
+  station_briefs.csv
+  station_briefs_text/<station>.txt

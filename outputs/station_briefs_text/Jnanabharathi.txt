@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  JNANABHARATHI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #97  No Junction
+     Coords       : 12.96096, 77.51165
+     Violations   : 476  |  Score: 767
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (3.6% main road)
+     Deploy window: 11am–1pm  (peak: 35.9%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #128  No Junction
+     Coords       : 12.97163, 77.5076
+     Violations   : 121  |  Score: 506
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (25.6% main road)
+     Deploy window: 10am–12pm  (peak: 54.5%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #188  No Junction
+     Coords       : 12.9798, 77.51063
+     Violations   : 24  |  Score: 266
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (62.5% main road)
+     Deploy window: 10am–12pm  (peak: 45.8%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #337  No Junction
+     Coords       : 12.93586, 77.51262
+     Violations   : 16  |  Score: 97
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (50.0% main road)
+     Deploy window: 10am–12pm  (peak: 56.2%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #395  No Junction
+     Coords       : 12.97409, 77.5091
+     Violations   : 64  |  Score: 77
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 2am–4am  (peak: 18.8%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

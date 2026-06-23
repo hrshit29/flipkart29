@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  CHIKKABANAVARA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #96  No Junction
+     Coords       : 13.04889, 77.49747
+     Violations   : 134  |  Score: 777
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (56.7% main road)
+     Deploy window: 10am–12pm  (peak: 44.8%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #280  No Junction
+     Coords       : 13.05496, 77.50761
+     Violations   : 101  |  Score: 129
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 11am–1pm  (peak: 35.6%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #407  No Junction
+     Coords       : 13.05021, 77.4945
+     Violations   : 61  |  Score: 74
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 1am–3am  (peak: 19.7%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #447  No Junction
+     Coords       : 13.05034, 77.50775
+     Violations   : 50  |  Score: 59
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 12pm–2pm  (peak: 22.0%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #461  No Junction
+     Coords       : 13.05986, 77.50683
+     Violations   : 19  |  Score: 54
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 57.9%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HAL OLD AIRPORT
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #3  No Junction
+     Coords       : 12.93338, 77.69016
+     Violations   : 10,210  |  Score: 36,109
+     Risk tier    : CRITICAL
+     Top offence  : wrong/no parking  (23.1% main road)
+     Deploy window: 4am–6am  (peak: 33.7%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #4  No Junction
+     Coords       : 12.94318, 77.69785
+     Violations   : 4,366  |  Score: 26,456
+     Risk tier    : CRITICAL
+     Top offence  : main road block  (59.5% main road)
+     Deploy window: 8am–10am  (peak: 36.8%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #22  No Junction
+     Coords       : 12.96317, 77.71718
+     Violations   : 2,806  |  Score: 4,149
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (2.6% main road)
+     Deploy window: 4am–6am  (peak: 34.2%)
+     Best day     : Tue  |  Top vehicle: MAXI-CAB
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #24  No Junction
+     Coords       : 12.95779, 77.70155
+     Violations   : 1,840  |  Score: 3,998
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (13.5% main road)
+     Deploy window: 10am–12pm  (peak: 38.8%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #51  No Junction
+     Coords       : 12.97211, 77.71173
+     Violations   : 841  |  Score: 1,893
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (17.8% main road)
+     Deploy window: 3am–5am  (peak: 13.8%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.

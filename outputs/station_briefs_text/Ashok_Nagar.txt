@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  ASHOK NAGAR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #32  BTP051 - Safina Plaza Junction
+     Coords       : 12.97252, 77.60715
+     Violations   : 1,653  |  Score: 2,848
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (7.8% main road)
+     Deploy window: 11am–1pm  (peak: 34.2%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #60  BTP172 - Nanjappa Circle
+     Coords       : 12.96203, 77.59824
+     Violations   : 1,320  |  Score: 1,468
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.2% main road)
+     Deploy window: 3am–5am  (peak: 19.8%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #178  BTP099 - Cash Pharmacy, Residency Road
+     Coords       : 12.96901, 77.60196
+     Violations   : 78  |  Score: 284
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (25.6% main road)
+     Deploy window: 4am–6am  (peak: 25.6%)
+     Best day     : Fri  |  Top vehicle: SCHOOL VEHICLE
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #189  BTP142 - Lower Agram Road Junction
+     Coords       : 12.9619, 77.61469
+     Violations   : 16  |  Score: 254
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (100.0% main road)
+     Deploy window: 12pm–2pm  (peak: 25.0%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #261  BTP132 - Anepalya Junction
+     Coords       : 12.95158, 77.60761
+     Violations   : 103  |  Score: 151
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.0% main road)
+     Deploy window: 10am–12pm  (peak: 51.5%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

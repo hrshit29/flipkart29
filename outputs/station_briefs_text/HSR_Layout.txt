@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  HSR LAYOUT
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #38  No Junction
+     Coords       : 12.90651, 77.63005
+     Violations   : 1,244  |  Score: 2,528
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (12.9% main road)
+     Deploy window: 12pm–2pm  (peak: 29.8%)
+     Best day     : Tue  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #46  No Junction
+     Coords       : 12.91219, 77.63614
+     Violations   : 1,932  |  Score: 2,295
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.1% main road)
+     Deploy window: 12pm–2pm  (peak: 31.9%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #103  No Junction
+     Coords       : 12.91208, 77.6259
+     Violations   : 433  |  Score: 711
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (2.8% main road)
+     Deploy window: 11am–1pm  (peak: 38.8%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #184  No Junction
+     Coords       : 12.91055, 77.64455
+     Violations   : 192  |  Score: 274
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 9am–11am  (peak: 73.4%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #213  No Junction
+     Coords       : 12.91724, 77.65172
+     Violations   : 175  |  Score: 219
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 10am–12pm  (peak: 46.3%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

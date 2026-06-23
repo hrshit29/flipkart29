@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  BELLANDUR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #28  No Junction
+     Coords       : 12.92902, 77.69511
+     Violations   : 521  |  Score: 3,277
+     Risk tier    : HIGH
+     Top offence  : main road block  (52.4% main road)
+     Deploy window: 4am–6am  (peak: 23.2%)
+     Best day     : Wed  |  Top vehicle: MAXI-CAB
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #37  No Junction
+     Coords       : 12.92695, 77.6787
+     Violations   : 2,007  |  Score: 2,588
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.5% main road)
+     Deploy window: 2am–4am  (peak: 18.6%)
+     Best day     : Wed  |  Top vehicle: MAXI-CAB
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #93  No Junction
+     Coords       : 12.8997, 77.67547
+     Violations   : 603  |  Score: 785
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.3% main road)
+     Deploy window: 10am–12pm  (peak: 37.8%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #99  No Junction
+     Coords       : 12.91739, 77.67228
+     Violations   : 297  |  Score: 747
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (14.8% main road)
+     Deploy window: 10am–12pm  (peak: 35.7%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #123  No Junction
+     Coords       : 12.91304, 77.67962
+     Violations   : 372  |  Score: 528
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.8% main road)
+     Deploy window: 9am–11am  (peak: 53.5%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

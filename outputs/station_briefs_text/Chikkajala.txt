@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  CHIKKAJALA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #9  No Junction
+     Coords       : 13.18541, 77.68009
+     Violations   : 4,759  |  Score: 12,407
+     Risk tier    : CRITICAL
+     Top offence  : wrong/no parking  (19.0% main road)
+     Deploy window: 4am–6am  (peak: 22.7%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⛔ Deploy tow + challan team immediately. Do NOT leave unattended.
+
+  #26  No Junction
+     Coords       : 13.19126, 77.64623
+     Violations   : 941  |  Score: 3,601
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (36.0% main road)
+     Deploy window: 1am–3am  (peak: 25.2%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #72  No Junction
+     Coords       : 13.12156, 77.63118
+     Violations   : 294  |  Score: 1,168
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (38.4% main road)
+     Deploy window: 12am–2am  (peak: 15.0%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #256  No Junction
+     Coords       : 13.14419, 77.61787
+     Violations   : 106  |  Score: 155
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (2.8% main road)
+     Deploy window: 12am–2am  (peak: 18.9%)
+     Best day     : Tue  |  Top vehicle: MOTOR CYCLE
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #306  No Junction
+     Coords       : 13.18391, 77.68639
+     Violations   : 97  |  Score: 116
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 3am–5am  (peak: 9.3%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  RAJAJINAGAR
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #14  BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road
+     Coords       : 12.98871, 77.55273
+     Violations   : 4,958  |  Score: 7,306
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (4.4% main road)
+     Deploy window: 3am–5am  (peak: 25.6%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #45  No Junction
+     Coords       : 13.00773, 77.52682
+     Violations   : 433  |  Score: 2,395
+     Risk tier    : HIGH
+     Top offence  : main road block  (51.5% main road)
+     Deploy window: 10am–12pm  (peak: 47.6%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #49  No Junction
+     Coords       : 13.01797, 77.53161
+     Violations   : 617  |  Score: 1,924
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (25.8% main road)
+     Deploy window: 10am–12pm  (peak: 41.8%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #115  No Junction
+     Coords       : 13.00293, 77.52603
+     Violations   : 75  |  Score: 589
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (70.7% main road)
+     Deploy window: 10am–12pm  (peak: 52.0%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #130  BTP010 - Rajajinagar Entrance
+     Coords       : 12.98479, 77.56006
+     Violations   : 324  |  Score: 474
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 9am–11am  (peak: 63.3%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  K.S. LAYOUT
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #110  No Junction
+     Coords       : 12.90966, 77.55007
+     Violations   : 92  |  Score: 635
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (71.7% main road)
+     Deploy window: 11am–1pm  (peak: 35.9%)
+     Best day     : Fri  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #121  No Junction
+     Coords       : 12.90686, 77.54604
+     Violations   : 126  |  Score: 550
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (48.4% main road)
+     Deploy window: 12pm–2pm  (peak: 16.7%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #134  No Junction
+     Coords       : 12.91151, 77.55211
+     Violations   : 55  |  Score: 447
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (83.6% main road)
+     Deploy window: 11am–1pm  (peak: 29.1%)
+     Best day     : Sat  |  Top vehicle: BUS (BMTC/KSRTC)
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #145  No Junction
+     Coords       : 12.90773, 77.5329
+     Violations   : 61  |  Score: 389
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (82.0% main road)
+     Deploy window: 5am–7am  (peak: 1.6%)
+     Best day     : Wed  |  Top vehicle: MOPED
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #374  No Junction
+     Coords       : 12.90592, 77.54239
+     Violations   : 70  |  Score: 82
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (1.4% main road)
+     Deploy window: 12pm–2pm  (peak: 12.9%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  ADUGODI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #40  BTP135 - UCO Bank Junction
+     Coords       : 12.93546, 77.61531
+     Violations   : 1,435  |  Score: 2,478
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (6.6% main road)
+     Deploy window: 11am–1pm  (peak: 44.7%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #74  No Junction
+     Coords       : 12.93225, 77.63176
+     Violations   : 735  |  Score: 1,101
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (4.1% main road)
+     Deploy window: 2am–4am  (peak: 33.3%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #138  No Junction
+     Coords       : 12.92579, 77.63367
+     Violations   : 187  |  Score: 412
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (9.6% main road)
+     Deploy window: 10am–12pm  (peak: 42.2%)
+     Best day     : Sat  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #265  No Junction
+     Coords       : 12.94018, 77.61995
+     Violations   : 69  |  Score: 143
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (15.9% main road)
+     Deploy window: 2am–4am  (peak: 5.8%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #266  No Junction
+     Coords       : 12.94212, 77.62229
+     Violations   : 92  |  Score: 141
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (6.5% main road)
+     Deploy window: 3am–5am  (peak: 22.8%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

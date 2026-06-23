@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  CHAMARAJPET
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #23  BTP048 - Shanthala Junction
+     Coords       : 12.97707, 77.57078
+     Violations   : 1,568  |  Score: 4,113
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (16.3% main road)
+     Deploy window: 7am–9am  (peak: 27.3%)
+     Best day     : Sat  |  Top vehicle: PASSENGER AUTO
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #112  BTP214 - 5th Main Chamrajpet  Junction
+     Coords       : 12.95805, 77.56735
+     Violations   : 114  |  Score: 611
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (36.8% main road)
+     Deploy window: 10am–12pm  (peak: 50.9%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #165  BTP089 - Police Quarters, Sultan Road
+     Coords       : 12.96029, 77.56258
+     Violations   : 58  |  Score: 331
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (58.6% main road)
+     Deploy window: 1am–3am  (peak: 19.0%)
+     Best day     : Thu  |  Top vehicle: LGV
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #166  BTP093 - Toll Gate, Mysore Road
+     Coords       : 12.95787, 77.55346
+     Violations   : 68  |  Score: 321
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (38.2% main road)
+     Deploy window: 2am–4am  (peak: 27.9%)
+     Best day     : Thu  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #229  BTP085 - Briyand Circle
+     Coords       : 12.968, 77.57019
+     Violations   : 75  |  Score: 186
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (18.7% main road)
+     Deploy window: 6am–8am  (peak: 37.3%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.

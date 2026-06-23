@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  YESHWANTHPURA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #50  No Junction
+     Coords       : 13.03062, 77.5363
+     Violations   : 544  |  Score: 1,915
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (15.1% main road)
+     Deploy window: 9am–11am  (peak: 48.5%)
+     Best day     : Sat  |  Top vehicle: MOTOR CYCLE
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #55  No Junction
+     Coords       : 13.03382, 77.55783
+     Violations   : 299  |  Score: 1,612
+     Risk tier    : HIGH
+     Top offence  : main road block  (56.2% main road)
+     Deploy window: 3am–5am  (peak: 37.5%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #61  No Junction
+     Coords       : 13.02921, 77.53935
+     Violations   : 294  |  Score: 1,461
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (30.6% main road)
+     Deploy window: 12am–2am  (peak: 25.2%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #89  No Junction
+     Coords       : 13.01891, 77.5577
+     Violations   : 400  |  Score: 796
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (12.8% main road)
+     Deploy window: 4am–6am  (peak: 29.5%)
+     Best day     : Wed  |  Top vehicle: CAR
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #90  No Junction
+     Coords       : 13.02748, 77.54277
+     Violations   : 401  |  Score: 792
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (7.7% main road)
+     Deploy window: 10am–12pm  (peak: 40.1%)
+     Best day     : Sun  |  Top vehicle: MOTOR CYCLE
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.

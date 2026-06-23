@@ -1,0 +1,19 @@
+# Core pipeline
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+
+# Forecasting extension (optional but recommended)
+statsmodels>=0.14
+
+# Visualisation (optional, for notebook exploration)
+matplotlib>=3.7
+seaborn>=0.12
+folium>=0.14          # interactive map output
+
+# Notebook
+jupyter>=1.0
+ipykernel>=6.0
+
+# Web Backend
+Flask>=3.0

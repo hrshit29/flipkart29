@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  V.V.PURAM (C.PET)
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #293  BTP105 - Shivasankara Circle
+     Coords       : 12.95683, 77.57514
+     Violations   : 115  |  Score: 123
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 2am–4am  (peak: 11.3%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #303  BTP106 - VV Puram College
+     Coords       : 12.95179, 77.57691
+     Violations   : 88  |  Score: 118
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (3.4% main road)
+     Deploy window: 1pm–3pm  (peak: 21.6%)
+     Best day     : Sun  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #361  BTP105 - Shivasankara Circle
+     Coords       : 12.9584, 77.57175
+     Violations   : 51  |  Score: 88
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (7.8% main road)
+     Deploy window: 7am–9am  (peak: 47.1%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #417  BTP212 - Minto Junction
+     Coords       : 12.96057, 77.57124
+     Violations   : 52  |  Score: 71
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 9am–11am  (peak: 55.8%)
+     Best day     : Thu  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #435  BTP193 - Vasavi Circle
+     Coords       : 12.94918, 77.57692
+     Violations   : 53  |  Score: 64
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 3am–5am  (peak: 24.5%)
+     Best day     : Tue  |  Top vehicle: CAR
+     ACTION       : ℹ️  Monitor. Add to monthly review.

@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  BYATARAYANAPURA
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #25  BTP096 - Gali Anjaneya Temple
+     Coords       : 12.95333, 77.5425
+     Violations   : 1,802  |  Score: 3,992
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (14.7% main road)
+     Deploy window: 1am–3am  (peak: 31.7%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #59  No Junction
+     Coords       : 12.9573, 77.51883
+     Violations   : 515  |  Score: 1,472
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (25.4% main road)
+     Deploy window: 11am–1pm  (peak: 32.0%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #64  BTP017 - Attiguppe Circle
+     Coords       : 12.96083, 77.52826
+     Violations   : 982  |  Score: 1,294
+     Risk tier    : HIGH
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 11am–1pm  (peak: 41.1%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : 🚨 Priority challan deployment. Schedule 2× daily sweeps.
+
+  #104  No Junction
+     Coords       : 12.95056, 77.52202
+     Violations   : 103  |  Score: 693
+     Risk tier    : MEDIUM
+     Top offence  : main road block  (71.8% main road)
+     Deploy window: 7am–9am  (peak: 25.2%)
+     Best day     : Mon  |  Top vehicle: CAR
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #119  No Junction
+     Coords       : 12.93595, 77.51789
+     Violations   : 356  |  Score: 555
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (4.8% main road)
+     Deploy window: 10am–12pm  (peak: 44.1%)
+     Best day     : Sun  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.

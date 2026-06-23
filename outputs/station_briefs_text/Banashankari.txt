@@ -1,0 +1,49 @@
+============================================================
+  DAILY ENFORCEMENT BRIEF  |  BANASHANKARI
+============================================================
+  Top 5 hotspots by congestion impact
+
+  #102  BTP115 - Sahasra Hospital, Jayanagar
+     Coords       : 12.91704, 77.57364
+     Violations   : 540  |  Score: 728
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (1.7% main road)
+     Deploy window: 2am–4am  (peak: 33.1%)
+     Best day     : Sat  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #120  BTP155 - Katriguppe Junction
+     Coords       : 12.92672, 77.55079
+     Violations   : 328  |  Score: 554
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (7.6% main road)
+     Deploy window: 10am–12pm  (peak: 49.1%)
+     Best day     : Wed  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #194  No Junction
+     Coords       : 12.93499, 77.53648
+     Violations   : 236  |  Score: 242
+     Risk tier    : MEDIUM
+     Top offence  : wrong/no parking  (0.0% main road)
+     Deploy window: 2am–4am  (peak: 4.2%)
+     Best day     : Thu  |  Top vehicle: SCOOTER
+     ACTION       : ⚠️  Include in regular patrol route. Flag repeat offenders.
+
+  #279  No Junction
+     Coords       : 12.94231, 77.54839
+     Violations   : 34  |  Score: 130
+     Risk tier    : LOW
+     Top offence  : wrong/no parking  (41.2% main road)
+     Deploy window: 12pm–2pm  (peak: 5.9%)
+     Best day     : Mon  |  Top vehicle: SCOOTER
+     ACTION       : ℹ️  Monitor. Add to monthly review.
+
+  #290  No Junction
+     Coords       : 12.91923, 77.54216
+     Violations   : 26  |  Score: 124
+     Risk tier    : LOW
+     Top offence  : main road block  (53.8% main road)
+     Deploy window: 12pm–2pm  (peak: 7.7%)
+     Best day     : Fri  |  Top vehicle: PASSENGER AUTO
+     ACTION       : ℹ️  Monitor. Add to monthly review.
